@@ -1,7 +1,7 @@
 # CEBT — Cánh Én Bất Tử (Silver Swallow)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square)](https://github.com/gaiavn-dev/CEBT/releases/latest)
-[![Language](https://img.shields.io/badge/Language-Tiếng%20Việt%20%2F%20English-d97706?style=flat-square)](#tính-năng-nổi-bật--key-features)
+[![Language](https://img.shields.io/badge/Language-Tiếng%20Việt%20%2F%20English-d97706?style=flat-square)](#hình-ảnh-giao-diện--screenshots)
 [![License](https://img.shields.io/badge/License-Free%20Non--Commercial%20%7C%20No%20Derivatives-b91c1c?style=flat-square)](./LICENSE)
 
 ![CEBT Title Screen](screenshots/01_title_screen.png)
@@ -17,17 +17,8 @@
 ## Tải Game / Download
 
 - Tải bản phát hành mới nhất cho Windows (64-bit) tại mục **[GitHub Releases](https://github.com/gaiavn-dev/CEBT/releases/latest)**.
-- Giải nén file `CEBT-v1.0-Windows-x64.zip` và chạy trực tiếp **`CEBT.exe`** — không cần cài đặt.
+- Giải nén file `.zip` vừa tải và chạy trực tiếp **`CEBT.exe`** — không cần cài đặt.
 - Tiến trình chơi được lưu tự động trên máy của người chơi.
-
----
-
-## Tính năng nổi bật / Key Features
-
-- **Chiến dịch Cốt truyện lịch sử (Story Mode):** Mở khóa tuần tự từng phi vụ lịch sử với hội thoại lồng tiếng song ngữ **Việt / Anh**, đài phát thanh cảnh báo phòng không và hệ thống kịch bản giàu cảm xúc.
-- **Buồng lái & Giao diện 3D Realism:** Tái hiện chi tiết buồng lái MiG-21MF (ra-đa **РП-22 Сапфир**, đồng hồ độ cao, tải G, tốc độ, nhiên liệu, pháo GSh-23L 23mm, tên lửa tầm nhiệt R-3S) cùng bàn đài chỉ huy **РСИУ-5В** và bản đồ ra-đa **P-35** trực quan.
-- **Xưởng Kỹ Thuật Khí Tài 1972 (Hangar):** Xem bản vẽ kỹ thuật 360° với ánh sáng PBR normal-map, kiểm tra bề mặt khí động học và thông số lịch sử của MiG-21MF, B-52G/D và F-4E.
-- **Tối ưu mượt mà:** Chạy ổn định 60+ FPS ngay cả trên laptop cấu hình cũ, hỗ trợ đầy đủ **Chuột + Bàn phím** và **Màn hình cảm ứng**, toàn màn hình mặc định (`F11` hoặc `Alt + Enter` để chuyển chế độ cửa sổ).
 
 ---
 
