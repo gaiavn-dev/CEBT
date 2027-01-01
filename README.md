@@ -1,4 +1,4 @@
-# CEBT — Cánh Én Bất Tử (Silver Swallow)
+# CEBT — Cánh Én Bất Tử
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square)](https://github.com/gaiavn-dev/CEBT/releases/latest)
 [![Language](https://img.shields.io/badge/Language-Tiếng%20Việt%20%2F%20English-d97706?style=flat-square)](#hình-ảnh-giao-diện--screenshots)
